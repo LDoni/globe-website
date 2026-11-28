@@ -11,7 +11,7 @@
       "units": "degree_C",
       "baseline": "1985\u20131990 plus 1993 (v3.1 adjusted climatology; derived from 1985\u20132012)",
       "baseline_url": "https://coralreefwatch.noaa.gov/product/5km/description_climatology.php",
-      "retrieved_at": "2026-11-27T16:49:14.378390+00:00",
+      "retrieved_at": "2026-11-28T15:40:16.450688+00:00",
       "native_resolution_deg": 0.05,
       "grid_spacing_deg": 2.0,
       "method": "Native grid subsampling; no spatial averaging. Broad ocean context only.",
@@ -42544,8 +42544,8 @@
       ],
       "raster_url": "data/monitoring/sst-anomaly-2026-11-26.png?v=eef5d65ed5e0",
       "legend_url": "data/monitoring/sst-legend-2026-11-26.png?v=5f207b1c0edd",
-      "raster_numeric_retrieved_at": "2026-11-27T16:49:14.378390+00:00",
-      "raster_retrieved_at": "2026-11-27T16:49:18.614153+00:00",
+      "raster_numeric_retrieved_at": "2026-11-28T15:40:16.450688+00:00",
+      "raster_retrieved_at": "2026-11-28T15:40:21.178142+00:00",
       "raster_source_url": "https://oceanwatch.pifsc.noaa.gov/erddap/wms/CRW_sst_anom_v1_0/request?service=WMS&version=1.3.0&request=GetMap&crs=CRS%3A84&bbox=0%2C-90%2C360%2C90&width=1800&height=900&layers=CRW_sst_anom_v1_0%3Asea_surface_temperature_anomaly&styles=&format=image%2Fpng&transparent=TRUE&bgcolor=0x808080&time=2026-11-26T12%3A00%3A00Z",
       "raster_bounds": [
         [
