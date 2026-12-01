@@ -4,6 +4,9 @@ date: 2026-12-01
 author: "GLOBO coordination team"
 categories: [Sampling]
 description: "The first GLOBO sampling took place in Vietnam on 29 November 2026. The sampling code is VNM01."
+# Locator map drawn from Natural Earth 1:50m Admin 0 Countries, v5.1.2 (public domain).
+image: ../assets/images/news/vietnam-locator.png
+image-alt: "Locator map highlighting Vietnam in mainland Southeast Asia"
 ---
 
 ```{=html}

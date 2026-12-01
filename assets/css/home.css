@@ -24,3 +24,37 @@
 .world-news-card h3 a{color:var(--ink);text-decoration:none}
 .world-news-card h3 a:hover{color:var(--teal);text-decoration:underline}
 .world-news-card .world-news-link{margin:0}
+
+.project-news .quarto-listing { margin-top: 0; }
+.project-news .quarto-listing-default .quarto-post {
+  display: grid;
+  gap: 14px;
+  margin: 0 0 16px;
+  padding: clamp(18px, 3vw, 28px);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--teal);
+  border-radius: 5px;
+  background: #fff;
+}
+.project-news .quarto-post > .thumbnail,
+.project-news .quarto-post > .body,
+.project-news .quarto-post > .metadata { width: auto; margin: 0; }
+.project-news .quarto-post > .thumbnail img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 900 / 508;
+  object-fit: contain;
+  border-radius: 4px;
+}
+.project-news .quarto-post .listing-title {
+  margin: 0 0 10px;
+  font-size: clamp(1.1rem, 1.7vw, 1.45rem);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.project-news .quarto-post .listing-title a { color: var(--ink); text-decoration: none; }
+.project-news .quarto-post .listing-title a:hover { color: var(--teal); text-decoration: underline; }
+.project-news .quarto-post .listing-description a { color: var(--ink); text-decoration: none; }
+.project-news .quarto-post .listing-description p { margin: 8px 0 0; }
+.project-news .quarto-post .metadata a { color: var(--muted); font-size: .8rem; }
