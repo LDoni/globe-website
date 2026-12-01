@@ -213,7 +213,7 @@ async def main():
      assert await page.locator('.project-email a').get_attribute('href')=='mailto:globo-initiative@googlegroups.com'
      assert await page.locator('.project-email a').is_visible()
     if slug=='pages/network.html':
-     preview=page.locator('.observatory-preview')
+     preview=page.locator('.observatory-preview[aria-labelledby=italian-observatories-title]')
      assert await preview.locator('h3').inner_text()=='Italian Omics Observatory Network of Marine Biodiversity'
      assert await preview.locator('a[href="https://www.marineomics.it/"]').get_attribute('href')=='https://www.marineomics.it/'
      await preview.scroll_into_view_if_needed()
