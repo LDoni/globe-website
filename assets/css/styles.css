@@ -87,6 +87,8 @@ html{scroll-padding-top:156px}.coordinator-logos{margin:0;gap:24px}.coordinator-
   margin: 0 0 18px;
   font-size: clamp(24px, 3vw, 30px);
 }
+.protocol-filter-specifications { margin: 24px auto 0; max-width: 912px; }
+.protocol-filter-specifications img { display: block; width: 100%; height: auto; }
 @media (min-width: 1000px) {
   .research-network-previews { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
   .research-network-previews .observatory-preview {
