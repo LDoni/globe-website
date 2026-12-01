@@ -1,0 +1,17 @@
+---
+title: "First GLOBO sampling in Vietnam"
+date: 2026-12-01
+author: "GLOBO coordination team"
+categories: [Sampling]
+description: "The first GLOBO sampling took place in Vietnam on 29 November 2026. The sampling code is VNM01."
+---
+
+```{=html}
+<article class="wrap prose" aria-labelledby="sampling-update-title">
+  <p><a href="../index.html">GLOBO home</a> · <a href="../pages/news.html">All project updates</a></p>
+  <h1 id="sampling-update-title">First GLOBO sampling in Vietnam</h1>
+  <p class="note">Published <time datetime="2026-12-01">1 December 2026</time> · GLOBO coordination team</p>
+  <p>The first GLOBO sampling took place in Vietnam on <time datetime="2026-11-29">29 November 2026</time>. The sampling code is <strong>VNM01</strong>.</p>
+  <p>Thank you to the team in Vietnam for getting the sampling campaign underway.</p>
+</article>
+```

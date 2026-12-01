@@ -108,7 +108,7 @@ async def main():
    assert await page.locator('[data-logo-motion-toggle]').count()==0
    assert await page.locator('.monitor-band, [data-enso-summary]').count()==0
    assert await page.locator('script[src$="assets/js/monitoring.js"]').count()==0
-   headline=page.locator('.world-news-card h3 a[href^="https://"]')
+   headline=page.locator('.world-news-card h3 a[href^="https://"]').first
    assert await headline.is_visible()
    assert len(await headline.inner_text())>100
    assert await headline.get_attribute('href')=='https://www.dailymail.com/sciencetech/article-16314697/Super-El-Nino-MEGA-temperatures-skyrocket.html'
@@ -204,7 +204,7 @@ async def main():
     await page.click('.menu-toggle');assert await page.locator('.menu-toggle').get_attribute('aria-expanded')=='true'
     await page.click('.menu-toggle')
    Path('test-results').mkdir(exist_ok=True);await page.screenshot(path=f'test-results/home-{width}.png',full_page=True)
-   await page.locator('.world-news-card').screenshot(path=f'test-results/world-news-{width}.png')
+   await page.locator('.world-news-card').first.screenshot(path=f'test-results/world-news-{width}.png')
    for slug in ['pages/network.html','pages/monitoring.html','pages/join.html','pages/protocol.html']:
     await page.goto(BASE+'/'+slug)
     await page.wait_for_load_state('networkidle')
